@@ -23,3 +23,4 @@ A política de privacidade do site informa que o PostHog registra página vista,
 - **Hipótese de causa:** o visitante chega sem contexto visual imediato do tour ou o CTA/preview não destaca o valor antes de rolar; já entre quem testa o tour, a intenção é alta (60,0% até `cta_demonstracao_click`, mediana de 51m 45s).
 - **Como testar:** rodar teste A/B de headline/preview do tour e conferir se há eventos paralelos de chat ou outros botões de WhatsApp (ex.: vendas/unidade) para não subcontar conversões.
 - **Ressalvas:** amostra muito pequena (~34 usuários), provável inclusão de acessos internos/testes próprios no `Default project` e ausência de filtro explícito de usuários internos confirmado na captura.
+Preenche funil PostHog com dados dos últimos 30 dias
